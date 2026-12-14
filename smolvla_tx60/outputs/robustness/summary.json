@@ -1,0 +1,249 @@
+[
+ {
+  "condition": "nominal",
+  "group": "baseline",
+  "desc": "training distribution",
+  "episodes": 30,
+  "successes": 30,
+  "success_rate": 1.0,
+  "ci95": [
+   0.8864829086095221,
+   1.0
+  ],
+  "mean_time_success_s": 6.701666666666667,
+  "chunk_ms_mean": 1539.4116784724533,
+  "seeds": [
+   1055397,
+   1055426
+  ],
+  "wall_s": 297.80563592910767
+ },
+ {
+  "condition": "pos_ood",
+  "group": "geometry",
+  "desc": "part offset 50-80 mm (training: <= 50 mm)",
+  "episodes": 30,
+  "successes": 25,
+  "success_rate": 0.8333333333333334,
+  "ci95": [
+   0.6643529481431982,
+   0.9266356575964831
+  ],
+  "mean_time_success_s": 6.86,
+  "chunk_ms_mean": 1574.135502476903,
+  "seeds": [
+   1055397,
+   1055426
+  ],
+  "wall_s": 404.7098066806793
+ },
+ {
+  "condition": "yaw_ood",
+  "group": "geometry",
+  "desc": "part yaw 30-45 deg (training: <= 30 deg)",
+  "episodes": 30,
+  "successes": 30,
+  "success_rate": 1.0,
+  "ci95": [
+   0.8864829086095221,
+   1.0
+  ],
+  "mean_time_success_s": 6.708333333333333,
+  "chunk_ms_mean": 1539.2901132021418,
+  "seeds": [
+   1055397,
+   1055426
+  ],
+  "wall_s": 305.2857620716095
+ },
+ {
+  "condition": "part_30mm",
+  "group": "geometry",
+  "desc": "30 mm cube (training: 40 mm)",
+  "episodes": 30,
+  "successes": 30,
+  "success_rate": 1.0,
+  "ci95": [
+   0.8864829086095221,
+   1.0
+  ],
+  "mean_time_success_s": 7.086666666666668,
+  "chunk_ms_mean": 1566.0567335699113,
+  "seeds": [
+   1055397,
+   1055426
+  ],
+  "wall_s": 318.75989985466003
+ },
+ {
+  "condition": "part_50mm",
+  "group": "geometry",
+  "desc": "50 mm cube (training: 40 mm)",
+  "episodes": 30,
+  "successes": 30,
+  "success_rate": 1.0,
+  "ci95": [
+   0.8864829086095221,
+   1.0
+  ],
+  "mean_time_success_s": 6.7299999999999995,
+  "chunk_ms_mean": 1660.5892396618663,
+  "seeds": [
+   1055397,
+   1055426
+  ],
+  "wall_s": 326.5752429962158
+ },
+ {
+  "condition": "bin_shift",
+  "group": "geometry",
+  "desc": "bin moved 100 mm in +y",
+  "episodes": 30,
+  "successes": 0,
+  "success_rate": 0.0,
+  "ci95": [
+   0.0,
+   0.113517091390478
+  ],
+  "mean_time_success_s": null,
+  "chunk_ms_mean": 1574.7496832559289,
+  "seeds": [
+   1055397,
+   1055426
+  ],
+  "wall_s": 840.7824211120605
+ },
+ {
+  "condition": "light_dim",
+  "group": "appearance",
+  "desc": "all lights x0.45",
+  "episodes": 30,
+  "successes": 29,
+  "success_rate": 0.9666666666666667,
+  "ci95": [
+   0.8332924860304112,
+   0.9940915620051425
+  ],
+  "mean_time_success_s": 6.560344827586207,
+  "chunk_ms_mean": 1553.6583590179,
+  "seeds": [
+   1055397,
+   1055426
+  ],
+  "wall_s": 317.2580108642578
+ },
+ {
+  "condition": "light_bright",
+  "group": "appearance",
+  "desc": "all lights x1.6",
+  "episodes": 30,
+  "successes": 30,
+  "success_rate": 1.0,
+  "ci95": [
+   0.8864829086095221,
+   1.0
+  ],
+  "mean_time_success_s": 6.696666666666666,
+  "chunk_ms_mean": 1576.2670911467123,
+  "seeds": [
+   1055397,
+   1055426
+  ],
+  "wall_s": 309.700336933136
+ },
+ {
+  "condition": "light_side",
+  "group": "appearance",
+  "desc": "main light from the side (shadows move)",
+  "episodes": 30,
+  "successes": 24,
+  "success_rate": 0.8,
+  "ci95": [
+   0.6269395261897256,
+   0.9049502189759876
+  ],
+  "mean_time_success_s": 6.922916666666666,
+  "chunk_ms_mean": 1596.4093761978438,
+  "seeds": [
+   1055397,
+   1055426
+  ],
+  "wall_s": 430.2936770915985
+ },
+ {
+  "condition": "part_green",
+  "group": "appearance",
+  "desc": "green part (training: red)",
+  "episodes": 30,
+  "successes": 30,
+  "success_rate": 1.0,
+  "ci95": [
+   0.8864829086095221,
+   1.0
+  ],
+  "mean_time_success_s": 7.058333333333333,
+  "chunk_ms_mean": 1580.036703309775,
+  "seeds": [
+   1055397,
+   1055426
+  ],
+  "wall_s": 319.7123601436615
+ },
+ {
+  "condition": "table_dark",
+  "group": "appearance",
+  "desc": "dark table top",
+  "episodes": 30,
+  "successes": 29,
+  "success_rate": 0.9666666666666667,
+  "ci95": [
+   0.8332924860304112,
+   0.9940915620051425
+  ],
+  "mean_time_success_s": 6.660344827586206,
+  "chunk_ms_mean": 1657.8055179664846,
+  "seeds": [
+   1055397,
+   1055426
+  ],
+  "wall_s": 342.0817096233368
+ },
+ {
+  "condition": "cam_shift",
+  "group": "camera",
+  "desc": "front camera moved 3 cm (x, y, -z) and turned 3 deg",
+  "episodes": 30,
+  "successes": 19,
+  "success_rate": 0.6333333333333333,
+  "ci95": [
+   0.45513246433604937,
+   0.7812629779598231
+  ],
+  "mean_time_success_s": 7.186842105263159,
+  "chunk_ms_mean": 1620.7044361500296,
+  "seeds": [
+   1055397,
+   1055426
+  ],
+  "wall_s": 528.6794600486755
+ },
+ {
+  "condition": "distractors",
+  "group": "clutter",
+  "desc": "2 extra cubes (yellow, green) on the table",
+  "episodes": 30,
+  "successes": 15,
+  "success_rate": 0.5,
+  "ci95": [
+   0.33153851227173764,
+   0.6684614877282624
+  ],
+  "mean_time_success_s": 7.2666666666666675,
+  "chunk_ms_mean": 1213.3449563963852,
+  "seeds": [
+   1055397,
+   1055426
+  ],
+  "wall_s": 472.6145601272583
+ }
+]

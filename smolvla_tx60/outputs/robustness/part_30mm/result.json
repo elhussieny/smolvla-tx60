@@ -1,0 +1,201 @@
+{
+ "condition": "part_30mm",
+ "group": "geometry",
+ "desc": "30 mm cube (training: 40 mm)",
+ "episodes": 30,
+ "successes": 30,
+ "success_rate": 1.0,
+ "ci95": [
+  0.8864829086095221,
+  1.0
+ ],
+ "mean_time_success_s": 7.086666666666668,
+ "chunk_ms_mean": 1566.0567335699113,
+ "seeds": [
+  1055397,
+  1055426
+ ],
+ "wall_s": 318.75989985466003,
+ "per_episode": [
+  {
+   "seed": 1055397,
+   "success": true,
+   "time_s": 6.45,
+   "chunk_ms_mean": 1589.3227638371172
+  },
+  {
+   "seed": 1055398,
+   "success": true,
+   "time_s": 7.1,
+   "chunk_ms_mean": 1604.104979162609
+  },
+  {
+   "seed": 1055399,
+   "success": true,
+   "time_s": 6.55,
+   "chunk_ms_mean": 1569.1401666699676
+  },
+  {
+   "seed": 1055400,
+   "success": true,
+   "time_s": 7.35,
+   "chunk_ms_mean": 1594.618215165004
+  },
+  {
+   "seed": 1055401,
+   "success": true,
+   "time_s": 7.6,
+   "chunk_ms_mean": 1599.0026128586449
+  },
+  {
+   "seed": 1055402,
+   "success": true,
+   "time_s": 7.15,
+   "chunk_ms_mean": 1589.9148191698866
+  },
+  {
+   "seed": 1055403,
+   "success": true,
+   "time_s": 6.85,
+   "chunk_ms_mean": 1493.5941113338533
+  },
+  {
+   "seed": 1055404,
+   "success": true,
+   "time_s": 6.65,
+   "chunk_ms_mean": 1570.4615903353745
+  },
+  {
+   "seed": 1055405,
+   "success": true,
+   "time_s": 6.0,
+   "chunk_ms_mean": 1603.3954254031414
+  },
+  {
+   "seed": 1055406,
+   "success": true,
+   "time_s": 7.15,
+   "chunk_ms_mean": 1608.3663194998128
+  },
+  {
+   "seed": 1055407,
+   "success": true,
+   "time_s": 7.0,
+   "chunk_ms_mean": 1624.3836456657543
+  },
+  {
+   "seed": 1055408,
+   "success": true,
+   "time_s": 7.05,
+   "chunk_ms_mean": 1534.5823818376327
+  },
+  {
+   "seed": 1055409,
+   "success": true,
+   "time_s": 7.2,
+   "chunk_ms_mean": 1553.375715164293
+  },
+  {
+   "seed": 1055410,
+   "success": true,
+   "time_s": 7.55,
+   "chunk_ms_mean": 1503.743494002265
+  },
+  {
+   "seed": 1055411,
+   "success": true,
+   "time_s": 7.15,
+   "chunk_ms_mean": 1587.973486331369
+  },
+  {
+   "seed": 1055412,
+   "success": true,
+   "time_s": 7.2,
+   "chunk_ms_mean": 1544.5498613310822
+  },
+  {
+   "seed": 1055413,
+   "success": true,
+   "time_s": 7.0,
+   "chunk_ms_mean": 1499.459708337478
+  },
+  {
+   "seed": 1055414,
+   "success": true,
+   "time_s": 7.3,
+   "chunk_ms_mean": 1544.9487013344576
+  },
+  {
+   "seed": 1055415,
+   "success": true,
+   "time_s": 7.75,
+   "chunk_ms_mean": 1540.583767714062
+  },
+  {
+   "seed": 1055416,
+   "success": true,
+   "time_s": 7.15,
+   "chunk_ms_mean": 1503.009312330202
+  },
+  {
+   "seed": 1055417,
+   "success": true,
+   "time_s": 7.55,
+   "chunk_ms_mean": 1538.7954702850298
+  },
+  {
+   "seed": 1055418,
+   "success": true,
+   "time_s": 6.8,
+   "chunk_ms_mean": 1571.7247290012892
+  },
+  {
+   "seed": 1055419,
+   "success": true,
+   "time_s": 7.3,
+   "chunk_ms_mean": 1525.8308956690598
+  },
+  {
+   "seed": 1055420,
+   "success": true,
+   "time_s": 7.05,
+   "chunk_ms_mean": 1619.045771001159
+  },
+  {
+   "seed": 1055421,
+   "success": true,
+   "time_s": 7.35,
+   "chunk_ms_mean": 1494.5144584974817
+  },
+  {
+   "seed": 1055422,
+   "success": true,
+   "time_s": 7.15,
+   "chunk_ms_mean": 1650.6714168256924
+  },
+  {
+   "seed": 1055423,
+   "success": true,
+   "time_s": 6.65,
+   "chunk_ms_mean": 1565.1991599952453
+  },
+  {
+   "seed": 1055424,
+   "success": true,
+   "time_s": 7.25,
+   "chunk_ms_mean": 1566.0634168380057
+  },
+  {
+   "seed": 1055425,
+   "success": true,
+   "time_s": 7.0,
+   "chunk_ms_mean": 1630.1479096655385
+  },
+  {
+   "seed": 1055426,
+   "success": true,
+   "time_s": 7.3,
+   "chunk_ms_mean": 1561.177701834822
+  }
+ ]
+}

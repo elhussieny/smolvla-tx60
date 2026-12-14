@@ -1,0 +1,77 @@
+[
+ {
+  "cpu": "unknown",
+  "threads": 2,
+  "logical_cpus": 18,
+  "affinity": 18,
+  "capability": "AVX2",
+  "amx": false,
+  "avx512_bf16": false,
+  "cpuinfo_head": "processor\t: 0\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 1\nmodel name\t: unknown\nstepping\t: unknown\ncpu MHz\t\t: 3163.841\ncache size\t: 8192 KB\nphysical id\t: 0\nsiblings\t: 18\ncore id\t\t: 0\ncpu cores\t: 18",
+  "lscpu": "Architecture:        x86_64\nCPU op-mode(s):      32-bit, 64-bit\nAddress sizes:       46 bits physical, 48 bits virtual\nByte Order:          Little Endian\nCPU(s):              18\nOn-line CPU(s) list: 0-17\nVendor ID:           AuthenticAMD\nModel name:          unknown\nCPU family:          25\nModel:               1\nThread(s) per core:  1\nCore(s) per socket:  18\nSocket(s):           1\nStepping:            unknown\nBogoMIPS:            3163.84\nFlags:               fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core fsgsbase bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clwb sha_ni xsaveopt xsavec xgetbv1 xsaves umip vaes vpclmulqdq rdpid fsrm\nHypervisor vendor:   Microsoft\nVirtualization type: full\nNUMA node(s):        1\nNUMA node0 CPU(s):   0-17\n",
+  "single": {
+   "mean": 5.8241504452,
+   "p50": 5.828444204499995,
+   "p95": 6.381173312500007,
+   "max": 6.6377327680000064,
+   "env_step_ms": 67.52844331999995
+  },
+  "multi": {
+   "mean": 5.880416755500003,
+   "p50": 5.830984223499996,
+   "p95": 6.5372557209500055,
+   "max": 6.617245446000027,
+   "env_step_ms": 69.61525875999996
+  }
+ },
+ {
+  "cpu": "unknown",
+  "threads": 4,
+  "logical_cpus": 20,
+  "affinity": 20,
+  "capability": "AVX2",
+  "amx": false,
+  "avx512_bf16": false,
+  "cpuinfo_head": "processor\t: 0\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 1\nmodel name\t: unknown\nstepping\t: unknown\ncpu MHz\t\t: 3092.028\ncache size\t: 8192 KB\nphysical id\t: 0\nsiblings\t: 20\ncore id\t\t: 0\ncpu cores\t: 20",
+  "lscpu": "Architecture:        x86_64\nCPU op-mode(s):      32-bit, 64-bit\nAddress sizes:       46 bits physical, 48 bits virtual\nByte Order:          Little Endian\nCPU(s):              20\nOn-line CPU(s) list: 0-19\nVendor ID:           AuthenticAMD\nModel name:          unknown\nCPU family:          25\nModel:               1\nThread(s) per core:  1\nCore(s) per socket:  20\nSocket(s):           1\nStepping:            unknown\nBogoMIPS:            3092.03\nFlags:               fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core fsgsbase bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clwb sha_ni xsaveopt xsavec xgetbv1 xsaves umip vaes vpclmulqdq rdpid fsrm\nHypervisor vendor:   Microsoft\nVirtualization type: full\nNUMA node(s):        1\nNUMA node0 CPU(s):   0-19\n",
+  "single": {
+   "mean": 3.60755097645,
+   "p50": 3.5519071869999976,
+   "p95": 3.969829575599999,
+   "max": 4.250141786,
+   "env_step_ms": 71.06845219999997
+  },
+  "multi": {
+   "mean": 3.3625571155500014,
+   "p50": 3.3387088810000023,
+   "p95": 3.625313688799984,
+   "max": 3.9629977019999956,
+   "env_step_ms": 63.982382410000014
+  }
+ },
+ {
+  "cpu": "unknown",
+  "threads": 8,
+  "logical_cpus": 24,
+  "affinity": 24,
+  "capability": "AVX2",
+  "amx": false,
+  "avx512_bf16": false,
+  "cpuinfo_head": "processor\t: 0\nvendor_id\t: AuthenticAMD\ncpu family\t: 25\nmodel\t\t: 1\nmodel name\t: unknown\nstepping\t: unknown\ncpu MHz\t\t: 3078.734\ncache size\t: 8192 KB\nphysical id\t: 0\nsiblings\t: 24\ncore id\t\t: 0\ncpu cores\t: 24",
+  "lscpu": "Architecture:        x86_64\nCPU op-mode(s):      32-bit, 64-bit\nAddress sizes:       46 bits physical, 48 bits virtual\nByte Order:          Little Endian\nCPU(s):              24\nOn-line CPU(s) list: 0-23\nVendor ID:           AuthenticAMD\nModel name:          unknown\nCPU family:          25\nModel:               1\nThread(s) per core:  1\nCore(s) per socket:  24\nSocket(s):           1\nStepping:            unknown\nBogoMIPS:            3078.73\nFlags:               fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 movbe popcnt aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core fsgsbase bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clwb sha_ni xsaveopt xsavec xgetbv1 xsaves umip vaes vpclmulqdq rdpid fsrm\nHypervisor vendor:   Microsoft\nVirtualization type: full\nNUMA node(s):        1\nNUMA node0 CPU(s):   0-23\n",
+  "single": {
+   "mean": 2.3124791010250005,
+   "p50": 2.2351464805000063,
+   "p95": 2.938046442950005,
+   "max": 3.0808994960000007,
+   "env_step_ms": 62.52271974000024
+  },
+  "multi": {
+   "mean": 2.1412127075749994,
+   "p50": 2.1453083520000007,
+   "p95": 2.4025319346999905,
+   "max": 2.5977323970000157,
+   "env_step_ms": 57.366065039999796
+  }
+ }
+]

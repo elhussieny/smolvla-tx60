@@ -1,0 +1,46 @@
+<!-- Simple 2-finger parallel gripper for the TX60 flange. Attached to link_6 by scene.py.
+     Frame: z = approach direction (along joint_6 axis, away from the flange), fingers slide along x.
+     One position actuator drives the left finger; an equality constraint mirrors the right finger.
+     Opening (gap between finger pads) = 0.08 - 2*q_left, i.e. 80 mm open ... 0 mm closed. -->
+<mujoco model="parallel_gripper">
+  <default>
+    <default class="grip">
+      <geom contype="1" conaffinity="1" friction="1.5 0.02 0.002" condim="4" solref="0.005 1"/>
+      <joint type="slide" axis="1 0 0" damping="5" armature="0.01"/>
+    </default>
+  </default>
+  <asset>
+    <material name="grip_dark" rgba="0.15 0.15 0.17 1"/>
+    <material name="grip_pad" rgba="0.3 0.3 0.32 1"/>
+  </asset>
+  <worldbody>
+    <body name="gripper_base" childclass="grip" gravcomp="1">
+      <!-- adapter flange + palm -->
+      <geom name="adapter" type="cylinder" pos="0 0 0.01" size="0.032 0.01" mass="0.12" material="grip_dark"/>
+      <geom name="palm" type="box" pos="0 0 0.035" size="0.055 0.025 0.015" mass="0.25" material="grip_dark"/>
+      <!-- wrist camera: on the palm side, looking along the approach axis past the fingers -->
+      <camera name="wrist" pos="0 -0.05 0.03" xyaxes="1 0 0 0 -0.834 0.552" fovy="75"/>
+      <!-- tool centre point between the finger pads -->
+      <site name="tcp" pos="0 0 0.095" size="0.006" rgba="0 1 1 1" group="4"/>
+      <body name="finger_left" pos="0 0 0.05" gravcomp="1">
+        <joint name="finger_left" range="0 0.04"/>
+        <geom name="finger_left_geom" type="box" pos="-0.046 0 0.035" size="0.006 0.012 0.035" mass="0.04" material="grip_pad"/>
+      </body>
+      <body name="finger_right" pos="0 0 0.05" gravcomp="1">
+        <joint name="finger_right" axis="-1 0 0" range="0 0.04"/>
+        <geom name="finger_right_geom" type="box" pos="0.046 0 0.035" size="0.006 0.012 0.035" mass="0.04" material="grip_pad"/>
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <joint joint1="finger_right" joint2="finger_left" polycoef="0 1 0 0 0" solref="0.005 1"/>
+  </equality>
+  <contact>
+    <exclude body1="gripper_base" body2="finger_left"/>
+    <exclude body1="gripper_base" body2="finger_right"/>
+  </contact>
+  <actuator>
+    <!-- ctrl = finger travel q in [0, 0.04] m; the env maps opening <-> q. Force limited to 40 N. -->
+    <position name="gripper" joint="finger_left" kp="2000" kv="40" ctrlrange="0 0.04" forcerange="-40 40"/>
+  </actuator>
+</mujoco>

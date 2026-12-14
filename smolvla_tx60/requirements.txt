@@ -1,0 +1,6 @@
+# conda create -n smolvla python=3.12 && conda activate smolvla && pip install -r requirements.txt
+lerobot[smolvla,dataset,training]==0.7.0
+mujoco==3.15.0
+imageio[ffmpeg]
+matplotlib
+pytest

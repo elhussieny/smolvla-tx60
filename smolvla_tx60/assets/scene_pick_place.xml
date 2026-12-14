@@ -1,0 +1,65 @@
+<!-- Pick-and-place cell for the Staubli TX60. Includes the unmodified arm model from
+     ../../mujoco/staubli_tx60/tx60.xml; the gripper (gripper.xml) is attached to link_6 at the
+     flange by scene.py (MJCF cannot add children to a body defined in an included file).
+     Units: m, kg, rad. Robot base at the world origin, zero pose = arm vertical ("candle"). -->
+<mujoco model="tx60_pick_place">
+  <include file="../../mujoco/staubli_tx60/tx60.xml"/>
+  <!-- the included file sets meshdir="assets" relative to *this* file; point it at the arm meshes -->
+  <compiler meshdir="../../mujoco/staubli_tx60/assets"/>
+
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10"/>
+  <statistic center="0.35 0 0.35" extent="1.2"/>
+
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.35 0.35 0.35" specular="0 0 0"/>
+    <global azimuth="150" elevation="-25" offwidth="640" offheight="640"/>
+    <quality shadowsize="2048"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.35 0.45 0.55" rgb2="0.1 0.1 0.12" width="256" height="1536"/>
+    <texture type="2d" name="floor" builtin="checker" rgb1="0.32 0.33 0.35" rgb2="0.27 0.28 0.3" width="256" height="256"/>
+    <material name="floor" texture="floor" texrepeat="6 6" texuniform="true"/>
+    <material name="table" rgba="0.62 0.6 0.56 1"/>
+    <material name="fixture" rgba="0.25 0.27 0.3 1"/>
+    <material name="part" rgba="0.85 0.15 0.12 1"/>
+    <material name="bin" rgba="0.15 0.35 0.75 1"/>
+  </asset>
+
+  <worldbody>
+    <light pos="0.4 -0.6 1.8" dir="-0.2 0.3 -1" directional="true" castshadow="true"/>
+    <light pos="0.6 0.6 1.6" dir="0 -0.3 -1" directional="false" castshadow="false" diffuse="0.3 0.3 0.3"/>
+    <geom name="floor" type="plane" size="2 2 0.05" material="floor"/>
+
+    <!-- work table: top surface at z = 0.20 m, starting 0.20 m in front of the robot base -->
+    <body name="table" pos="0.55 0 0.10">
+      <geom name="table_top" type="box" size="0.35 0.40 0.10" material="table" friction="0.8 0.005 0.0001"/>
+    </body>
+
+    <!-- fixture plate (part nest) centred at (0.45, -0.15); 180 x 180 x 10 mm -->
+    <body name="fixture" pos="0.45 -0.15 0.205">
+      <geom name="fixture_plate" type="box" size="0.09 0.09 0.005" material="fixture"/>
+    </body>
+
+    <!-- open bin centred 300 mm from the fixture at (0.45, +0.15); inner 140 x 140 mm, walls 80 mm -->
+    <body name="bin" pos="0.45 0.15 0.20">
+      <geom name="bin_floor" type="box" pos="0 0 0.005" size="0.08 0.08 0.005" material="bin"/>
+      <geom name="bin_wall_xp" type="box" pos="0.075 0 0.045" size="0.005 0.08 0.04" material="bin"/>
+      <geom name="bin_wall_xn" type="box" pos="-0.075 0 0.045" size="0.005 0.08 0.04" material="bin"/>
+      <geom name="bin_wall_yp" type="box" pos="0 0.075 0.045" size="0.07 0.005 0.04" material="bin"/>
+      <geom name="bin_wall_yn" type="box" pos="0 -0.075 0.045" size="0.07 0.005 0.04" material="bin"/>
+      <site name="bin_center" pos="0 0 0.01" size="0.005" rgba="0 1 0 0.5" group="4"/>
+    </body>
+
+    <!-- the part: 40 mm cube, 0.15 kg (aluminium), resting on the fixture plate -->
+    <body name="part" pos="0.45 -0.15 0.23">
+      <freejoint name="part_joint"/>
+      <geom name="part_geom" type="box" size="0.02 0.02 0.02" mass="0.15" material="part"
+            friction="1.0 0.01 0.001" condim="4"/>
+      <site name="part_center" size="0.004" rgba="1 1 0 1" group="4"/>
+    </body>
+
+    <!-- fixed front camera looking back at the robot over the table -->
+    <camera name="front" pos="1.2 0 0.95" xyaxes="0 1 0 -0.655 0 0.755" fovy="55"/>
+  </worldbody>
+</mujoco>
